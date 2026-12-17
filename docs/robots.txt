@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://fobass.github.io/gamesclub/sitemap.xml
+
+Sitemap: https://quiettablegames.net/sitemap.xml
